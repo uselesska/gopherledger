@@ -1,0 +1,7 @@
+.env
+.env.*
+.idea/
+*.exe
+*.test
+coverage.out
+/exports/
